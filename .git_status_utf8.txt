@@ -1,0 +1,85 @@
+﻿On branch master
+Your branch is up to date with 'origin/master'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   .expo/types/router.d.ts
+	modified:   .gitignore
+	new file:   .idea/caches/deviceStreaming.xml
+	new file:   .idea/deviceManager.xml
+	new file:   .idea/misc.xml
+	new file:   .idea/vcs.xml
+	new file:   .idea/workspace.xml
+	new file:   .vscode/launch.json
+	new file:   .vscode/settings.json
+	new file:   GUIA_COMPLETO.md
+	new file:   GUIA_RAPIDO.md
+	new file:   INSTRUCOES_WEB.md
+	new file:   README.md
+	new file:   RESUMO_FINAL.md
+	new file:   RESUMO_PROJETO.md
+	new file:   TECNICO.md
+	new file:   TESTES.md
+	new file:   android/.gitignore
+	new file:   android/app/build.gradle
+	new file:   android/app/debug.keystore
+	new file:   android/app/proguard-rules.pro
+	new file:   android/app/src/debug/AndroidManifest.xml
+	new file:   android/app/src/debugOptimized/AndroidManifest.xml
+	new file:   android/app/src/main/AndroidManifest.xml
+	new file:   android/app/src/main/java/com/anonymous/cadastroapp/MainActivity.kt
+	new file:   android/app/src/main/java/com/anonymous/cadastroapp/MainApplication.kt
+	new file:   android/app/src/main/res/drawable-hdpi/splashscreen_logo.png
+	new file:   android/app/src/main/res/drawable-mdpi/splashscreen_logo.png
+	new file:   android/app/src/main/res/drawable-xhdpi/splashscreen_logo.png
+	new file:   android/app/src/main/res/drawable-xxhdpi/splashscreen_logo.png
+	new file:   android/app/src/main/res/drawable-xxxhdpi/splashscreen_logo.png
+	new file:   android/app/src/main/res/drawable/ic_launcher_background.xml
+	new file:   android/app/src/main/res/drawable/rn_edit_text_material.xml
+	new file:   android/app/src/main/res/mipmap-hdpi/ic_launcher.webp
+	new file:   android/app/src/main/res/mipmap-hdpi/ic_launcher_round.webp
+	new file:   android/app/src/main/res/mipmap-mdpi/ic_launcher.webp
+	new file:   android/app/src/main/res/mipmap-mdpi/ic_launcher_round.webp
+	new file:   android/app/src/main/res/mipmap-xhdpi/ic_launcher.webp
+	new file:   android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp
+	new file:   android/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp
+	new file:   android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp
+	new file:   android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp
+	new file:   android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp
+	new file:   android/app/src/main/res/values/colors.xml
+	new file:   android/app/src/main/res/values/strings.xml
+	new file:   android/app/src/main/res/values/styles.xml
+	new file:   android/build.gradle
+	new file:   android/gradle.properties
+	new file:   android/gradle/wrapper/gradle-wrapper.jar
+	new file:   android/gradle/wrapper/gradle-wrapper.properties
+	new file:   android/gradlew
+	new file:   android/gradlew.bat
+	new file:   android/settings.gradle
+	new file:   app.json
+	new file:   app/CadastroCliente.tsx
+	new file:   app/CadastroPedido.tsx
+	new file:   app/CadastroProduto.tsx
+	new file:   app/_layout.tsx
+	new file:   app/clientes.tsx
+	new file:   app/index.tsx
+	new file:   app/pedidos.tsx
+	new file:   app/produtos.tsx
+	new file:   mocks/exemplos.ts
+	new file:   package-lock.json
+	new file:   package.json
+	new file:   services/storage.ts
+	new file:   tsconfig.json
+	new file:   types/index.ts
+	new file:   utils/helpers.ts
+	new file:   web-config.json
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   package.json
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	.git_status.txt
+

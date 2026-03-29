@@ -1,0 +1,9 @@
+{
+  "name": "Cadastro App",
+  "short_name": "CadApp",
+  "description": "Aplicativo para cadastro de produtos, clientes e pedidos",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#007AFF"
+}
